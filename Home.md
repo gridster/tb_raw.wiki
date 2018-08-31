@@ -1,5 +1,7 @@
 # Teriell Base Bot
 
+Simple bot boilerplate for web embedding.
+
 Foundation is the Botkit Anywhere package.
 Ambition is a German version and a raw foundation for further application.
 
